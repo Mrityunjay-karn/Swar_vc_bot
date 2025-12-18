@@ -1,0 +1,7 @@
+pyrogram
+tgcrypto
+pytgcalls
+yt-dlp
+aiohttp
+python-dotenv
+youtube-search-python
